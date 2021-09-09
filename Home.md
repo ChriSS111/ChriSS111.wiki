@@ -1,0 +1,2 @@
+Welcome to the ChriSS111 wiki!
+Yesss now you can sermr type...... This is going to be interesting wow I learned anout something that ptobalby yook mist others a year to find iut about......lrts see first I will get my passive income together 
